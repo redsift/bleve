@@ -1,6 +1,6 @@
 module github.com/blevesearch/bleve/v2
 
-go 1.13
+go 1.25.0
 
 require (
 	github.com/RoaringBitmap/roaring v0.9.4
@@ -25,5 +25,16 @@ require (
 	github.com/steveyen/gtreap v0.1.0
 	github.com/syndtr/goleveldb v1.0.0
 	go.etcd.io/bbolt v1.3.5
-	golang.org/x/text v0.3.0
+	golang.org/x/text v0.39.0
+)
+
+require (
+	github.com/blevesearch/mmap-go v1.0.3 // indirect
+	github.com/couchbase/ghistogram v0.1.0 // indirect
+	github.com/golang/snappy v0.0.1 // indirect
+	github.com/inconshreveable/mousetrap v1.0.0 // indirect
+	github.com/mschoch/smat v0.2.0 // indirect
+	github.com/spf13/pflag v1.0.3 // indirect
+	golang.org/x/net v0.56.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
 )
